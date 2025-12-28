@@ -3,10 +3,33 @@
 <head>
     <title>ОБО МНЕ</title>
 </head>
-<body>
-    <h1>Мухсинова Алина</h1>
+<body> 
+    <!-- HEADER -->
+    <header>
+        <h1>Мухсинова Алина</h1>
+        <p>Небольшая информация обо мне</p>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <ul>
+            <li><a href="#base info">Базовая инфа</a> </li>
+            <li><a href="#hobbies">Хобби</a> </li>
+            <li><a href="#goals">Цели</a> </li>
+            <li><a href="#schedule">Расписание на пн</a> </li>
+            <li><a href="#form">форма</a> </li>
+        </ul>
+    </nav>
+
+    <main>
+    <section id="base info"> 
+    <h2>Базовая информация</h2>
     <p> Немного о себе, на данный момент мне 16 лет и я ученица 11 класса, проживающая в городе Алматы. На мой взгляд я достаточно любознательная личность,
         с постоянным желание учить что-то новое. Имею небольшой круг близких мне людей, с которыми у меня сходятся интересы </p>
+    </section>
+
+      
+    <section id="hobbies">
     <h2>Мои хобби:</h2>
     <ul>
         <li>Чтение книг</li>
@@ -14,10 +37,15 @@
         <li>Рисование</li>
     </ul>
     
-        <p> Если говорить о хобби по подробнее то, интересуюсь чтением книг. Начала я этим интересоваться всего пару лет назад, благодаря моей подруге которая
+        <p> Если говорить о хобби подробнее то, интересуюсь чтением книг. Начала я этим интересоваться всего пару лет назад, благодаря моей подруге которая
         показала мне очень интересную книгу. На данный момент у меня уже есть небольшая библиотека состоящая из более 20 книг.
         Также я увлекаюсь игрой на гитаре. Этим я интересуюсь уже больше года и достаточно не плохо играю, но хотелось бы углубиться в эту сферу по больше.  </p>
-    <h2>Мои цели:</h2>
+    </section>
+    
+
+    <div class="Дополнительная инфа">
+    <section id="goals">
+        <h2>Мои цели:</h2>
     <ol>
         <li>Стать хорошим специалистом в области програмирования</li>
         <li>Улучшить свои хнания в облвсти музыки</li>
@@ -25,14 +53,109 @@
         <li>Знать желаемые мной языки на хорошем уровне</li>
         <li>Поступить за границу</li>
     </ol>
+    </section>
 
-    <h2>Киса</h2>
+    <article>
+        <h2>Языки которые я бы хотела выучить</h2>
+        <ol>
+            <li>Английский</li>
+            <li>Корейский</li>
+            <li>Немецкий</li>
+            <li>Испанский</li>
+        </ol>
+    </article>
+    </div>
+
+    <section id="schedule">
+    <h2>Расписание</h2>
+    <table border="1">
+    <thead>
+        <tr>
+            <th colspan="2">Понидельник</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Время</td>
+            <td>Урок</td>
+        </tr>
+        <tr>
+            <td>8:00</td>
+            <td>Физра</td>
+        </tr>
+        <tr>
+            <td>8:50</td>
+            <td>География</td>
+        </tr>
+        <tr>
+            <td>9:45</td>
+            <td>Алгебра</td>
+        </tr>
+        <tr>
+            <td>10:40</td>
+            <td>Казахский язык</td>
+        </tr>
+        <tr>
+            <td>11:30</td>
+            <td>Английский</td>
+        </tr>
+        <tr>
+            <td>12:20</td>
+            <td>Литература</td>
+        </tr>
+
+    </tbody>
+    </table>
+    </section>
+    
+
+
+    <section id="form">
+        <h2>Форма для связи</h2>
+
+        <p>
+            <label for="name">Введите имя</label><br>
+            <input type="text" id="name" name="name">
+        </p> 
+
+        <p>
+            <label for="email">Введите ваш email</label><br>
+            <input type="email" id="email" name="email">
+        </p>
+
+        <p>
+        <label for="topic">Какое из моих интересов вам понравилось</label><br>
+        <select id="topic" name="topic">
+        <option>Чтение</option>
+        <option>Игра на гитаре</option>
+        <option>Рисование</option>
+        </select>
+        </p>
+
+        <p>
+        <label for="message">Сообщение </label><br>
+        <textarea id="message" rows="2"></textarea>
+        </p>
+
+
+        <button type="submit">Отправить</button><br>
+        <button type="submit">Удалить</button>
+        </section>
+
+    </main>
+
+    </section>
+
+
+    <h2>Киса на прощание</h2>
     <img src="https://img.freepik.com/free-photo/beautiful-shot-white-british-shorthair-kitten_181624-57681.jpg" alt="Мили котик" width="300">
     
+
     <h2>Ссылки</h2>
     <a href="https://github.com">Github</a><br>
     <a href="https://youtube.com">Youtube</a><br>
     <a href="https://instagram.com">Instagram</a>
 
+    <footer>Краткая информация обо мне на 2025 год</footer>
 </body>
 </html>
